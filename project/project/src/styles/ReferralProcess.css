@@ -1,0 +1,16 @@
+.referral-process {
+    padding: 40px;
+    background-color: white;
+    text-align: center;
+  }
+  
+  .steps {
+    display: flex;
+    justify-content: space-around;
+  }
+  
+  .step {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+  }
